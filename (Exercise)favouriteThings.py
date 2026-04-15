@@ -13,4 +13,6 @@ def favourite_things(*args):
         else:
             print(f"another of my favourite things is {arg}")
 
-favourite_things('this thing', 'that thing', 'things') 
+favourite_things('this thing', 'that thing', 'things')
+
+#what about plurals that don't end in s (e.g. bison, fish) and singulars that end in s (e.g. moss, this)?
